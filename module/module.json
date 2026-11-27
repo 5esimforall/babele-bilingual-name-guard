@@ -1,0 +1,14 @@
+{
+  "id": "babele-bilingual-name-guard",
+  "title": "Babele 双语名称去重",
+  "description": "Prevent identical translated and original names from being repeated by the Chinese Babele converters. No changes to source files or world documents.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "13", "verified": "13.351", "maximum": "13" },
+  "esmodules": ["scripts/main.mjs"],
+  "relationships": {
+    "requires": [
+      { "id": "babele", "type": "module", "compatibility": { "minimum": "2.9.1" } },
+      { "id": "dnd-simplified-chinese-babele-patch", "type": "module", "compatibility": { "minimum": "1.0.202" } }
+    ]
+  }
+}
