@@ -5,9 +5,10 @@
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "typecheck": "tsc --noEmit",
-    "check": "node --check module/scripts/main.mjs && node --check module/scripts/guard.mjs && npm run typecheck"
+    "check": "node --check module/scripts/main.mjs && node --check module/scripts/guard.mjs && tsc --noEmit"
   },
   "devDependencies": {
+    "fvtt-types": "github:5esimforall/fvtt-types-v13#v13.351.0",
     "typescript": "^7.0.2"
   }
 }
