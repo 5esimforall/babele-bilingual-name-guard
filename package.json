@@ -1,11 +1,13 @@
 {
   "name": "babele-bilingual-name-guard",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "typecheck": "tsc --noEmit",
-    "check": "node --check module/scripts/main.mjs && node --check module/scripts/guard.mjs && tsc --noEmit"
+    "check": "node --check module/scripts/main.mjs && node --check module/scripts/guard.mjs && node --check tools/package.mjs && tsc --noEmit",
+    "package": "node tools/package.mjs"
   },
   "devDependencies": {
     "fvtt-types": "github:5esimforall/fvtt-types-v13#v13.351.0",
